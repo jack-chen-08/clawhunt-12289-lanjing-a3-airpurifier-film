@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>岚净 A3 桌面空气净化器 · 产品介绍短片 · 12289</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>岚净 A3 · 12s 竖屏产品介绍</h1>
+    <p class="sub">全部画面由代码逐帧绘制（Canvas 2D），点击播放或拖动进度条预览；导出见 docs/RUN.md</p>
+  </header>
+  <main>
+    <div class="stage-wrap">
+      <canvas id="stage" width="1080" height="1920"></canvas>
+    </div>
+    <div class="panel">
+      <div class="row">
+        <span id="time">00:00 / 00:15</span>
+        <span id="caption">只留清风 | 岚净 A3 · 桌面空气净化器</span>
+      </div>
+      <input id="scrub" type="range" min="0" max="449" value="0" aria-label="进度" />
+      <div class="row">
+        <button id="play" aria-pressed="false">播放</button>
+        <span class="hint">空格 播放/暂停 · ←/→ 逐帧 · Home 回首帧</span>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="./app/player.js"></script>
+</body>
+</html>

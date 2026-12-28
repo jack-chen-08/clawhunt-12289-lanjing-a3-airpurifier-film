@@ -1,0 +1,18 @@
+:root { --bg: #faf6ee; --panel: #ffffff; --line: #e4d8c2; --text: #2f2a22; --muted: #8b8375; --accent: #d9480f; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; background: var(--bg); color: var(--text);
+  font: 14px/1.5 "Segoe UI", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif; }
+header h1 { margin: 0 0 4px; font-size: 20px; }
+header .sub { margin: 0 0 14px; color: var(--muted); font-size: 12px; }
+main { display: grid; grid-template-columns: 360px 1fr; gap: 20px; align-items: start; }
+.stage-wrap { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+#stage { display: block; width: 100%; height: auto; border-radius: 8px; background: #fdf1d6; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+#time { font-family: ui-monospace, monospace; color: var(--accent); }
+#caption { color: var(--text); font-size: 13px; }
+#scrub { width: 100%; margin: 6px 0 14px; accent-color: var(--accent); }
+button { background: var(--accent); color: #ffffff; border: 0; border-radius: 8px; padding: 8px 18px;
+  font: inherit; font-weight: 600; cursor: pointer; }
+button[aria-pressed="true"] { background: #ffd23f; color: #2b2118; }
+.hint { color: var(--muted); font-size: 12px; }

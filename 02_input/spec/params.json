@@ -1,0 +1,70 @@
+{
+  "schema": "clawhunt/visual-video/v1",
+  "order": 12289,
+  "product": {
+    "name": "岚净 A3 桌面空气净化器",
+    "brand": "岚净 LANJING",
+    "shape": "purifier"
+  },
+  "canvas": {
+    "w": 1080,
+    "h": 1920
+  },
+  "fps": 30,
+  "duration": 13,
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "start": 0,
+      "end": 120
+    },
+    {
+      "id": "s2",
+      "role": "features",
+      "start": 120,
+      "end": 270
+    },
+    {
+      "id": "s3",
+      "role": "cta",
+      "start": 270,
+      "end": 390
+    }
+  ],
+  "timing": {
+    "featureStride": 50
+  },
+  "palette": {
+    "bg0": "#eef6ee",
+    "bg1": "#cfe3ea",
+    "accent": "#2f8fd0",
+    "text": "#1c2b3a",
+    "muted": "#6b8ba3",
+    "card": "#ffffff",
+    "pill": "#ffd24a",
+    "barTrack": "#9bb8cc",
+    "shade": "#a8c8dd",
+    "glow": "#d6f0ff",
+    "frame": "#3f6f8c"
+  },
+  "copy": {
+    "hook": "只留清风",
+    "hookSub": "岚净 A3 · 桌面空气净化器",
+    "sectionTitle": "为什么是岚净 A3",
+    "features": [
+      "CADR 45m³/h 小户型覆盖",
+      "静音档 22dB 不扰眠",
+      "滤芯 6 个月更换提醒"
+    ],
+    "cta": "把清风留在屋里",
+    "price": "¥699",
+    "ctaFoot": "扫码下单 · 顺丰包邮"
+  },
+  "export": {
+    "out": "artifacts/lanjing_a3_13s.mp4",
+    "codec": "libx264",
+    "crf": 18,
+    "pixFmt": "yuv420p"
+  }
+}

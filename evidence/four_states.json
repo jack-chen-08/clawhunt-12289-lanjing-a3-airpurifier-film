@@ -1,0 +1,133 @@
+{
+ "order": "12289",
+ "total_assertions": 31,
+ "states": [
+  {
+   "state": "reference",
+   "ok": true,
+   "fail": 0,
+   "failed_ids": []
+  },
+  {
+   "state": "starter",
+   "ok": true,
+   "fail": 10,
+   "failed_ids": [
+    "D1_clip_meta",
+    "D3_caption_schedule",
+    "D4_progress_schedule",
+    "D5_seek_and_clamp",
+    "F5_loop_at_end",
+    "F6_caption_dom",
+    "F7_timecode",
+    "V5_features_cards",
+    "V7_progress_bar",
+    "V10_first_frame_rendered"
+   ],
+   "expect_all_red": [
+    "D1_clip_meta",
+    "D3_caption_schedule",
+    "D4_progress_schedule",
+    "D5_seek_and_clamp",
+    "F5_loop_at_end",
+    "F6_caption_dom",
+    "F7_timecode",
+    "V5_features_cards",
+    "V7_progress_bar"
+   ],
+   "missing": []
+  },
+  {
+   "state": "mutant_D1",
+   "desc": "场景内局部帧多算 1 秒（字卡与进度整体提前）",
+   "ok": true,
+   "failed_ids": [
+    "D3_caption_schedule",
+    "D4_progress_schedule",
+    "D5_seek_and_clamp",
+    "F6_caption_dom"
+   ],
+   "expect": [
+    "D3_caption_schedule",
+    "D4_progress_schedule",
+    "D5_seek_and_clamp",
+    "F6_caption_dom"
+   ]
+  },
+  {
+   "state": "mutant_D2",
+   "desc": "总帧数少算 1 秒（15s 只剩 420 帧）",
+   "ok": true,
+   "failed_ids": [
+    "D1_clip_meta",
+    "D5_seek_and_clamp",
+    "F7_timecode"
+   ],
+   "expect": [
+    "D1_clip_meta",
+    "D5_seek_and_clamp",
+    "F7_timecode"
+   ]
+  },
+  {
+   "state": "mutant_D3",
+   "desc": "进度条宽度写死一半，不随帧号增长",
+   "ok": true,
+   "failed_ids": [
+    "V7_progress_bar"
+   ],
+   "expect": [
+    "V7_progress_bar"
+   ]
+  },
+  {
+   "state": "mutant_D4",
+   "desc": "卖点卡片用背景色填充（卡片在画面里消失）",
+   "ok": true,
+   "failed_ids": [
+    "V5_features_cards"
+   ],
+   "expect": [
+    "V5_features_cards"
+   ]
+  },
+  {
+   "state": "mutant_D5",
+   "desc": "字卡索引整体后移一位（第一张字卡被跳过）",
+   "ok": true,
+   "failed_ids": [
+    "D3_caption_schedule",
+    "F6_caption_dom"
+   ],
+   "expect": [
+    "D3_caption_schedule",
+    "F6_caption_dom"
+   ]
+  },
+  {
+   "state": "mutant_D6",
+   "desc": "播到片尾不回环（停在末帧）",
+   "ok": true,
+   "failed_ids": [
+    "F5_loop_at_end"
+   ],
+   "expect": [
+    "F5_loop_at_end"
+   ]
+  },
+  {
+   "state": "alt_1",
+   "ok": true,
+   "fail": 0,
+   "failed_ids": []
+  },
+  {
+   "state": "alt_2",
+   "ok": true,
+   "fail": 0,
+   "failed_ids": []
+  }
+ ],
+ "problems": [],
+ "all_ok": true
+}

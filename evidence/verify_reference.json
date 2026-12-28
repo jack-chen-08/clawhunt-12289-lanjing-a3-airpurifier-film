@@ -1,0 +1,164 @@
+{
+ "app": "/mnt/c/Users/X/Desktop/clawhunt/中标交付_20261228/12289/03_reference",
+ "total": 31,
+ "fail": 0,
+ "failed_ids": [],
+ "all_ok": true,
+ "results": [
+  {
+   "id": "S1_no_network",
+   "ok": true,
+   "detail": "无外链/网络调用"
+  },
+  {
+   "id": "S2_spec_check",
+   "ok": true,
+   "detail": "CHECK PASS: spec.js 与 params.json 一致 sha256=7179ecb7088d9661"
+  },
+  {
+   "id": "S3_no_other_order_ids",
+   "ok": true,
+   "detail": "无他单号"
+  },
+  {
+   "id": "S4_local_deps_only",
+   "ok": true,
+   "detail": "html 引用 3 条本地文件, js import 2 条本地模块"
+  },
+  {
+   "id": "Q1_spec_frozen",
+   "ok": true,
+   "detail": "specSha256=7179ecb7088d app=7179ecb7088d"
+  },
+  {
+   "id": "G1_license_present",
+   "ok": true,
+   "detail": "05_license 文件 ['LICENSE_CC0.md', '授权说明.md']"
+  },
+  {
+   "id": "G2_four_parts_present",
+   "ok": true,
+   "detail": "requirement=['AC原文.md', '原始需求.md', '需求演进_第2轮.md', '验收口径.md'] rubric.json=True"
+  },
+  {
+   "id": "G3_no_todo_markers",
+   "ok": true,
+   "detail": "无 TODO/FIXME"
+  },
+  {
+   "id": "D1_clip_meta",
+   "ok": true,
+   "detail": "{'frames': 390, 'fps': 30, 'duration': 13}"
+  },
+  {
+   "id": "D2_scene_boundaries",
+   "ok": true,
+   "detail": "边界={'0': 's1', '119': 's1', '120': 's2', '269': 's2', '270': 's3', '389': 's3'} 期望={'0': 's1', '119': 's1', '120': 's2', '269': 's2', '270': 's3', '389': 's3'}"
+  },
+  {
+   "id": "D3_caption_schedule",
+   "ok": true,
+   "detail": "全部一致=True"
+  },
+  {
+   "id": "D4_progress_schedule",
+   "ok": true,
+   "detail": "[['s1', True, True, True], ['s2', True, True, True], ['s3', True, True, True]]"
+  },
+  {
+   "id": "D5_seek_and_clamp",
+   "ok": true,
+   "detail": "got=[150, 389, 0, 389, 70] want=[150, 389, 0, 389, 70]"
+  },
+  {
+   "id": "F1_scrub_control",
+   "ok": true,
+   "detail": "frame=150 time=00:05 / 00:13 期望 frame=150 time=00:05 / 00:13"
+  },
+  {
+   "id": "F2_play_pause",
+   "ok": true,
+   "detail": "播放后 frame=4 暂停后=4"
+  },
+  {
+   "id": "F3_space_toggle",
+   "ok": true,
+   "detail": "空格一次=True 两次=False"
+  },
+  {
+   "id": "F4_frame_step_keys",
+   "ok": true,
+   "detail": "→51 ←50 Home→0"
+  },
+  {
+   "id": "F5_loop_at_end",
+   "ok": true,
+   "detail": "片尾播放后 frame=0"
+  },
+  {
+   "id": "F6_caption_dom",
+   "ok": true,
+   "detail": "210→'静音档 22dB 不扰眠' 360→'把清风留在屋里 | ¥699'"
+  },
+  {
+   "id": "F7_timecode",
+   "ok": true,
+   "detail": "末帧时间码=00:12 / 00:13 期望=00:12 / 00:13"
+  },
+  {
+   "id": "F8_console_clean",
+   "ok": true,
+   "detail": "pageerror/console.error: 无"
+  },
+  {
+   "id": "V1_canvas_geometry",
+   "ok": true,
+   "detail": "canvas=1080x1920"
+  },
+  {
+   "id": "V2_bg_gradient",
+   "ok": true,
+   "detail": "顶部近 bg0=True 底部近 bg1=True"
+  },
+  {
+   "id": "V3_hook_content",
+   "ok": true,
+   "detail": "accent=103 text=282 muted=54"
+  },
+  {
+   "id": "V4_hook_cards_absent",
+   "ok": true,
+   "detail": "card=0 pill=0（hook 段应无）"
+  },
+  {
+   "id": "V5_features_cards",
+   "ok": true,
+   "detail": "card=3436 pill=0"
+  },
+  {
+   "id": "V6_cta_pill",
+   "ok": true,
+   "detail": "pill=656 card=0 text=319"
+  },
+  {
+   "id": "V7_progress_bar",
+   "ok": true,
+   "detail": "帧60=169px(期望169) 帧360=1000px(期望1000)"
+  },
+  {
+   "id": "V8_deterministic_frames",
+   "ok": true,
+   "detail": "帧60 15fc66477c0ccf33→15fc66477c0ccf33 帧210 cd68188a287dddb7→cd68188a287dddb7"
+  },
+  {
+   "id": "V9_scenes_differ",
+   "ok": true,
+   "detail": "三态哈希 15fc66477c0ccf33 cd68188a287dddb7 8f2f1f947d71a01e"
+  },
+  {
+   "id": "V10_first_frame_rendered",
+   "ok": true,
+   "detail": "首帧 d1f91cd07f375fea 有别于帧60 15fc66477c0ccf33"
+  }
+ ]
+}
